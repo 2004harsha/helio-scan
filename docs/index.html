@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="helioscan-mode" content="browser">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Triage solar panel photos by fault, priority and estimated energy loss.">
+<title>HelioScan</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 1h12l5 5v12l-5 5H6l-5-5V6z' fill='%231d4f96'/%3E%3Cpath d='M8.5 1v22M15.5 1v22' stroke='%23fff' stroke-width='1.4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="demo" id="demo" hidden>Demo data. These results are illustrative, not model predictions.</p>
+<header class="top">
+  <a class="brand" href="#/" aria-label="HelioScan home">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M7.8 1v22H6l-5-5V6l5-5zm1.4 0h5.6v22H9.2zm7 0H18l5 5v12l-5 5h-1.8z"/></svg>
+    HelioScan
+  </a>
+  <nav aria-label="Main">
+    <a href="#/inspect" data-nav="inspect">Upload</a>
+    <a href="#/fleet" data-nav="fleet">Fleet</a>
+    <a href="#/model" data-nav="model">Model</a>
+    <a href="#/settings" data-nav="settings">Settings</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1"><noscript>HelioScan needs JavaScript turned on.</noscript></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="tip" aria-hidden="true" hidden></div>
+<dialog id="confirm" aria-labelledby="confirm-title" aria-describedby="confirm-text">
+  <h2 id="confirm-title">Delete this inspection?</h2>
+  <p id="confirm-text"></p>
+  <div class="row end">
+    <button class="btn" type="button" id="confirm-no">Keep it</button>
+    <button class="btn danger" type="button" id="confirm-yes">Delete inspection</button>
+  </div>
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

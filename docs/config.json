@@ -1,0 +1,84 @@
+{
+ "card": {
+  "name": "resnet18",
+  "version": "2026.12.26",
+  "classes": [
+   "Bird-drop",
+   "Clean",
+   "Dusty",
+   "Electrical-damage",
+   "Physical-Damage",
+   "Snow-Covered"
+  ],
+  "input_size": 224,
+  "resize_mode": "squash",
+  "mean": [
+   0.485,
+   0.456,
+   0.406
+  ],
+  "std": [
+   0.229,
+   0.224,
+   0.225
+  ],
+  "temperature": 0.6443492555180861,
+  "confidence_threshold": 0.72
+ },
+ "faults": {
+  "Bird-drop": {
+   "priority": "medium",
+   "loss_pct": [
+    5,
+    30
+   ],
+   "action": "Spot-clean the droppings soon; localised shading can cause hotspots."
+  },
+  "Clean": {
+   "priority": "none",
+   "loss_pct": [
+    0,
+    0
+   ],
+   "action": "No action needed. Continue routine inspections."
+  },
+  "Dusty": {
+   "priority": "low",
+   "loss_pct": [
+    5,
+    25
+   ],
+   "action": "Add to the next scheduled cleaning round."
+  },
+  "Electrical-damage": {
+   "priority": "critical",
+   "loss_pct": [
+    30,
+    100
+   ],
+   "action": "Isolate the panel and send a qualified electrician; possible fire or shock risk."
+  },
+  "Physical-Damage": {
+   "priority": "high",
+   "loss_pct": [
+    10,
+    50
+   ],
+   "action": "Inspect on site for cracks and moisture ingress; plan repair or replacement."
+  },
+  "Snow-Covered": {
+   "priority": "medium",
+   "loss_pct": [
+    30,
+    100
+   ],
+   "action": "Temporary: let the snow slide or melt, or clear it with a soft roof rake."
+  }
+ },
+ "days": 30,
+ "settings": {
+  "panel_watts": 400.0,
+  "sun_hours": 5.0,
+  "tariff_inr": 8.0
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "resnet18",
+  "version": "2026.12.26",
+  "classes": [
+    "Bird-drop",
+    "Clean",
+    "Dusty",
+    "Electrical-damage",
+    "Physical-Damage",
+    "Snow-Covered"
+  ],
+  "input_size": 224,
+  "resize_mode": "squash",
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "temperature": 0.6443492555180861,
+  "confidence_threshold": 0.72
+}
