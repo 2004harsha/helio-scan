@@ -15,7 +15,7 @@ The first start needs internet to install packages. The app opens at <http://127
 
 ## Put it online
 
-The `docs/` folder is a static version that runs the CNN in the visitor's browser with ONNX Runtime Web. It is ready for GitHub Pages: see [DEPLOY.md](DEPLOY.md).
+The `docs/` folder is a static version that runs the CNN in the visitor's browser with ONNX Runtime Web. It is ready for GitHub Pages or Netlify: see [DEPLOY.md](DEPLOY.md).
 
 ## Results
 

@@ -53,6 +53,22 @@ Wait a few minutes, then open:
 
 **Check it:** open the link and upload a panel photo. You should get a label, a confidence and a heatmap. The first visit downloads about 37 MB, so it is slower than later ones.
 
+## Deploy on Netlify (alternative to GitHub Pages)
+
+`netlify.toml` is already in the repository. It tells Netlify to publish `docs/` with no build command.
+
+1. In Netlify, click **Add new site → Import an existing project**, then choose **GitHub** and pick `2004harsha/helio-scan`.
+2. Leave **Build command** empty. Confirm **Publish directory** is `docs`.
+3. Click **Deploy site**.
+
+Netlify serves the same browser-only app at the `*.netlify.app` address it gives you (you can rename the site or attach a custom domain under **Site configuration → Domain management**). After you change `web/` or retrain and rebuild `docs/`, commit and push to GitHub and Netlify redeploys automatically.
+
+From a terminal, with [Node.js](https://nodejs.org) installed, you can also deploy without connecting the repository:
+
+```bash
+npx netlify-cli deploy --prod --dir=docs
+```
+
 ## If something goes wrong
 
 | Problem | Fix |
