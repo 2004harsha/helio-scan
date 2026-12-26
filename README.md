@@ -1,4 +1,4 @@
-# HelioScan
+# HelioScan - helio-scan-jvqc.netlify.app
 
 Photo-based fault triage for solar panels. Drop in inspection photos and get a diagnosis, a confidence you can act on, a heatmap of the evidence, and a repair queue ordered by urgency.
 
